@@ -1,0 +1,136 @@
+# POKÉMON OLGYN - BETWEEN WORLDS
+# .gitignore per Pokémon Essentials
+
+#===============================================================================
+# GAME PROJECT FILES (NON COMMITTARE IL GIOCO BASE)
+#===============================================================================
+
+# Pokémon Essentials base files (troppo grandi, scaricabili separatamente)
+GAME_PROJECT/Audio/
+GAME_PROJECT/Graphics/
+GAME_PROJECT/Data/*.rxdata
+GAME_PROJECT/Data/*.rvdata
+GAME_PROJECT/Data/*.rvdata2
+GAME_PROJECT/*.exe
+GAME_PROJECT/*.dll
+
+# RPG Maker XP files
+GAME_PROJECT/Game.rgssad
+GAME_PROJECT/Game.ini
+
+# Keep only custom data
+!GAME_PROJECT/PBS/
+!GAME_PROJECT/Plugins/
+
+#===============================================================================
+# DEVELOPMENT FILES
+#===============================================================================
+
+# Save files
+GAME_PROJECT/Saves/
+*.rxsave
+*.rvdata
+*.rvdata2
+
+# Logs
+GAME_PROJECT/errorlog.txt
+GAME_PROJECT/Logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+#===============================================================================
+# ARCHIVED ROM HACK TOOLS (GBA - non servono più)
+#===============================================================================
+_ARCHIVED_ROM_HACK_TOOLS/
+
+#===============================================================================
+# ASSETS (solo placeholder, non file finali grandi)
+#===============================================================================
+
+# Large binary assets (aggiungi manualmente quelli necessari)
+*.psd
+*.ai
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.avi
+*.mp4
+*.mov
+
+# Keep small assets
+!ASSETS/SPRITES/*.png
+!ASSETS/MUSIC/*.mid
+
+#===============================================================================
+# IDE & EDITOR FILES
+#===============================================================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# RubyMine / IntelliJ
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+#===============================================================================
+# CREDENTIALS & SECRETS
+#===============================================================================
+.env
+*.key
+credentials.json
+secrets.yml
+
+#===============================================================================
+# BUILD & DISTRIBUTION
+#===============================================================================
+dist/
+build/
+*.zip
+*.rar
+*.7z
+
+# Keep documentation archives
+!DOCUMENTATION/*.zip
+
+#===============================================================================
+# TESTING
+#===============================================================================
+test_saves/
+debug/
+
+#===============================================================================
+# CUSTOM RULES
+#===============================================================================
+
+# Large documentation files (keep only .md files)
+DOCUMENTATION/*.pdf
+DOCUMENTATION/*.docx
+
+# Keep the roadmap
+!Pokemon_Olgyn_Roadmap.docx
+
+#===============================================================================
+# ALWAYS INCLUDE (override above rules)
+#===============================================================================
+!.gitkeep
+!README.md
+!LICENSE
